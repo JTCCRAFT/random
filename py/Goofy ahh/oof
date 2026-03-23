@@ -1,0 +1,13 @@
+while True:
+    try:
+        # Ask for input and try to convert it to a number
+        a = int(input('Please enter a number... '))
+        # If conversion works, break the loop
+        break
+    except ValueError:
+        # If conversion fails, show this and loop again
+        print("Hey skibidi! That's not a number! Try again.")
+
+# Once we have a valid number, print 'oof' that many times
+for i in range(a):
+    print('oof')
